@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobTrack · TechyCamp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo">Techy<span>Camp</span> <em>/ JobTrack</em></div>
+    <div class="live" id="health"><span class="dot"></span><span>Checking…</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="kicker">// DevOps Batch 05 · course app</div>
+      <h1>Track every DevOps job <span class="grad">you go after.</span></h1>
+      <p class="sub">Save jobs, move them from <b>Saved</b> to <b>Offer</b>, and watch this app grow from your laptop to Kubernetes over 8 weeks.</p>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="card">
+      <h2>Add a job</h2>
+      <form id="add">
+        <input name="title" placeholder="Job title, e.g. Junior DevOps Engineer" required maxlength="80">
+        <input name="company" placeholder="Company" required maxlength="80">
+        <input name="city" placeholder="City or Remote" maxlength="80">
+        <button type="submit">Add job</button>
+      </form>
+      <p class="msg" id="msg" role="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="list-head">
+        <h2>Your jobs</h2>
+        <select id="filter" aria-label="Filter by status"><option value="">All statuses</option></select>
+      </div>
+      <ul class="jobs" id="jobs"><li class="empty">Loading…</li></ul>
+    </section>
+  </main>
+
+  <footer id="info">TechyCamp · DevOps for Beginners</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
